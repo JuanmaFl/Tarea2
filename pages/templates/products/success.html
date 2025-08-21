@@ -1,0 +1,12 @@
+{% extends 'pages/base.html' %}
+
+{% block title %} {{ title }} {% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="alert alert-success text-center">
+        <h4>{{ message }}</h4>
+        <a href="{% url 'products' %}" class="btn btn-primary mt-3">Back to Products</a>
+    </div>
+</div>
+{% endblock %}

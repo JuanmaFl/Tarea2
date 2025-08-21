@@ -1,0 +1,22 @@
+{% extends 'pages/base.html' %}
+
+{% block title %} {{ title }} {% endblock %}
+{% block header_title %} {{ subtitle }} {% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="card">
+        <div class="card-header">
+            {{ subtitle }}
+        </div>
+        <div class="card-body">
+            <p>{{ description }}</p>
+            <ul class="list-unstyled">
+                <li><strong>Phone:</strong> {{ phone }}</li>
+                <li><strong>Email:</strong> {{ email }}</li>
+                <li><strong>Address:</strong> {{ address }}</li>
+            </ul>
+        </div>
+    </div>
+</div>
+{% endblock %}
